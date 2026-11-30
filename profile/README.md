@@ -1,6 +1,8 @@
-# Empowering Businesses. Driving Innovation. Shaping the Future.
+
 
 ![REACH Group](./assets/banner.svg)
+
+# Empowering Businesses. Driving Innovation. Shaping the Future.
 
 [REACH Group](https://reachgroup.ae/) is a diversified business group headquartered in the United Arab Emirates, delivering integrated solutions across multiple industries.
 
